@@ -28,7 +28,7 @@ Comprehensive lab covers all configuration topics on the CCNA exam. This lab cov
 <img src="https://i.imgur.com/MvVbDhm.png" height="80%" width="80%" /> <br />
 Adjust hostnames in this configuration file for each router/swtich based on the layer in the network topology (edge, core, distrbution, access), then copy and paste commands from configuration file into the command line of the devices:<br />
 
-[Part 1 - Initial Setup](https://github.com/jwczerwinski/CCNA-Mega-Lab/blob/main/Part%201%20-%20Initial%20Setup.txt)<br />
+[Part 1 - Initial Setup](https://github.com/attaullahshafiq10/CN_Mega_Lab/blob/main/Part%201%20-%20Initial%20Setup.txt)<br />
 Verify Results:<br />
 <img src="https://i.imgur.com/grtBVBQ.png" height="80%" width="80%" /> <br />
 <img src="https://i.imgur.com/AAyQwxI.png" height="80%" width="80%" /> <br />
@@ -49,7 +49,7 @@ Identify interfaces connecting to endpoints - Use command 'show interfaces statu
 
 Copy and paste commands from this configuration file into the command line of the devices:<br />
 
-[Part 2 - VLANs, Layer-2 EtherChannel](https://github.com/jwczerwinski/CCNA-Mega-Lab/blob/main/Part%202%20-%20VLANs%2C%20Layer-2%20EtherChannel.txt)<br />
+[Part 2 - VLANs, Layer-2 EtherChannel](https://github.com/attaullahshafiq10/CN_Mega_Lab/blob/main/Part%202%20-%20VLANs%2C%20Layer-2%20EtherChannel.txt)<br />
 Verify Results:<br />
 Verify steps 1 & 2 - flags & protocols: S, U, P, PAgP & LACP <br />
 <img src="https://i.imgur.com/HOT8ejU.png" height="80%" width="80%" /> <br />
@@ -86,7 +86,7 @@ Command 'show cdp neighbor' won't show interface connections between router and 
 Copy and paste commands from this configuration file into the command line of the devices:<br />
 
 
-[Part 3 - IP Addresses, Layer-3 Etherchannel, HSRP](https://github.com/jwczerwinski/CCNA-Mega-Lab/blob/main/Part%203%20-%20IP%20Addresses%2C%20Layer-3%20Etherchannel%2C%20HSRP.txt)<br />
+[Part 3 - IP Addresses, Layer-3 Etherchannel, HSRP](https://github.com/attaullahshafiq10/CN_Mega_Lab/blob/main/Part%203%20-%20IP%20Addresses%2C%20Layer-3%20Etherchannel%2C%20HSRP.txt)<br />
 Verify Results:<br />
 Verify step 1: <br />
 <img src="https://i.imgur.com/BDPmZ7d.png" height="80%" width="80%" /> <br />
@@ -121,7 +121,7 @@ Verify steps 12 - 19: <br />
 #Step 2 - For ASW-A1 interface f0/2 connection with WLC1, use command 'spanning-tree portfast trunk' to enable portfast on the trunk connection.<br />
 Copy and paste commands from this configuration file into the command line of the devices:<br />
 
-[Part 4 - Rapid Spanning Tree Protocol](https://github.com/jwczerwinski/CCNA-Mega-Lab/blob/main/Part%204%20-%20Rapid%20Spanning%20Tree%20Protocol.txt)<br />
+[Part 4 - Rapid Spanning Tree Protocol](https://github.com/attaullahshafiq10/CN_Mega_Lab/blob/main/Part%204%20-%20Rapid%20Spanning%20Tree%20Protocol.txt)<br />
 Verify Results:<br />
 Verify steps 1, 1a & 1b: <br />
 <img src="https://i.imgur.com/MmemZnk.png" height="80%" width="80%" /> <br />
@@ -135,7 +135,7 @@ Verify step 2: <br />
 
 Copy and paste commands from this configuration file into the command line of the devices:<br />
 
-[Part 5 - Static and Dynamic Routing](https://github.com/jwczerwinski/CCNA-Mega-Lab/blob/main/Part%205%20-%20Static%20and%20Dynamic%20Routing.txt)<br />
+[Part 5 - Static and Dynamic Routing](https://github.com/attaullahshafiq10/CN_Mega_Lab/blob/main/Part%205%20-%20Static%20and%20Dynamic%20Routing.txt)<br />
 Verify Results:<br />
 Verify steps 1a - 1g: <br />
 <img src="https://i.imgur.com/sQMr7zk.png" height="80%" width="80%" /> <br />
@@ -162,7 +162,7 @@ Verify steps 2a - 2b: <br />
 
 Copy and paste commands from this configuration file into the command line of the devices:<br />
 
-[Part 6 - Network Services: DHCP, DNS, NTP, SNMP, Syslog, FTP, SSH, NAT](https://github.com/jwczerwinski/CCNA-Mega-Lab/blob/main/Part%203%20-%20IP%20Addresses%2C%20Layer-3%20Etherchannel%2C%0HSRP.txt)<br />
+[Part 6 - Network Services: DHCP, DNS, NTP, SNMP, Syslog, FTP, SSH, NAT](https://github.com/attaullahshafiq10/CN_Mega_Lab/blob/main/Part%203%20-%20IP%20Addresses%2C%20Layer-3%20Etherchannel%2C%0HSRP.txt)<br />
 Verify Results:<br />
 Verify step 1: <br />
 <img src="https://i.imgur.com/9mkKQWt.png" height="80%" width="80%" /> <br />
@@ -206,7 +206,7 @@ Verify step 13: <br />
 
 Copy and paste commands from this configuration file into the command line of the devices:<br />
 
-[Part 7 – Security: ACLs and Layer-2 Security Features](https://github.com/jwczerwinski/CCNA-Mega-Lab/blob/main/Part%207%20-%20Security%20-%20ACLs%20and%20Layer-2%20Security%20Features.txt)<br />
+[Part 7 – Security: ACLs and Layer-2 Security Features](https://github.com/attaullahshafiq10/CN_Mega_Lab/blob/main/Part%207%20-%20Security%20-%20ACLs%20and%20Layer-2%20Security%20Features.txt)<br />
 Verify Results:<br />
 Verify step 1: <br />
 <img src="https://i.imgur.com/sN1Yxqn.png" height="80%" width="80%" /> <br />
@@ -222,7 +222,7 @@ Verify step 4: <br />
 
 Copy and paste commands from this configuration file into the command line of the devices:<br />
 
-[Part 8 – IPv6](https://github.com/jwczerwinski/CCNA-Mega-Lab/blob/main/Part%208%20%E2%80%93%20IPv6.txt)<br />
+[Part 8 – IPv6](https://github.com/attaullahshafiq10/CN_Mega_Lab/blob/main/Part%208%20%E2%80%93%20IPv6.txt)<br />
 Verify Results:<br />
 Verify steps 1a - 1e: <br />
 <img src="https://i.imgur.com/cEZfrQj.png" height="80%" width="80%" /> <br />
@@ -250,6 +250,6 @@ Verify step 4: <br />
 
 <h1>Complete</h1>
 
-[Complete Lab File Here](https://github.com/jwczerwinski/CCNA-Mega-Lab/blob/main/CCNA%20Mega%20Lab%20(Jeremy_s%20IT%20Lab)_Complete.pka)<br />
+[Complete Lab File Here](https://github.com/attaullahshafiq10/CN_Mega_Lab/blob/main/CCNA%20Mega%20Lab%20(Jeremy_s%20IT%20Lab)_Complete.pka)<br />
 <img src="https://i.imgur.com/XNTwD38.png" height="80%" width="80%" /> <br />
 
